@@ -16,7 +16,7 @@ export const AgronomistChat: React.FC = () => {
       id: 'init-1',
       role: 'assistant',
       content:
-        'Greetings. I am the Stillfield Estate Agronomist & Harvest Concierge. How may I assist you with today’s dawn-cut harvest, soil terroir data, culinary preparations, or our 100% direct fair grower payouts in Indian Rupees (₹)?',
+        'Greetings. I am the Direct Market Access Agronomist & Harvest Concierge. How may I assist you with today’s dawn-cut harvest, soil terroir data, culinary preparations, or our 100% direct fair grower payouts in Indian Rupees (₹)?',
       timestamp: 'Just now',
       modelUsed: 'gemini-3.8-flash',
     },
@@ -126,14 +126,14 @@ export const AgronomistChat: React.FC = () => {
           05 / AI Agronomist & Harvest Concierge
         </span>
         <h2 className="font-claude-serif text-3xl sm:text-4xl text-[#16221A] tracking-tight">
-          Stillfield Agronomic Advisor
+          Direct Market Access Agronomic Advisor
         </h2>
         <p className="text-xs sm:text-sm text-[#3E4F44] leading-relaxed font-claude-sans">
           Powered by Gemini multi-turn reasoning, guiding you through regenerative agriculture, peak ripeness, and culinary preparations.
         </p>
       </div>
 
-      {/* Main Chat Box Container with Stillfield styling */}
+      {/* Main Chat Box Container */}
       <div className="bg-white rounded-3xl border border-[#16221A]/10 shadow-[0_16px_40px_-12px_rgba(20,40,29,0.07)] overflow-hidden flex flex-col h-[640px]">
         
         {/* Top Header Bar */}
@@ -145,7 +145,7 @@ export const AgronomistChat: React.FC = () => {
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-claude-serif font-bold text-sm text-[#16221A]">
-                  Stillfield Agronomist
+                  Direct Market Access Agronomist
                 </span>
                 <span className="w-2 h-2 rounded-full bg-[#4F9D2D] animate-pulse" />
               </div>

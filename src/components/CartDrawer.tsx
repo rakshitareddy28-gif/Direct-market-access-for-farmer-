@@ -273,7 +273,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   <span className="font-mono-nums">₹{coldLogisticsFee.toLocaleString()}</span>
                 </div>
                 <div className="flex justify-between text-[#3E4F44]">
-                  <span>Stillfield Platform Maintenance</span>
+                  <span>Direct Market Platform Maintenance</span>
                   <span className="font-mono-nums">₹{platformFee.toLocaleString()}</span>
                 </div>
                 {growerTip > 0 && (

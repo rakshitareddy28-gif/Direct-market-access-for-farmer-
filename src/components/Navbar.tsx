@@ -35,7 +35,7 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header className="sticky top-0 z-40 bg-[#F7F6F2]/90 backdrop-blur-md border-b border-[#16221A]/10 px-4 md:px-8 py-3.5 transition-all">
       <div className="max-w-[1360px] mx-auto flex items-center justify-between gap-6">
         
-        {/* Zone 1: Brand Wordmark (Stillfield Estate & Direct Market Access) */}
+        {/* Zone 1: Brand Wordmark */}
         <button
           onClick={() => setActiveTab('catalog')}
           className="flex items-center gap-2.5 text-left group whitespace-nowrap shrink-0 focus:outline-none cursor-pointer"
@@ -45,7 +45,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
           <div>
             <span className="font-claude-serif font-bold text-lg md:text-xl tracking-tight text-[#16221A] block leading-none">
-              Stillfield
+              Direct Market Access
             </span>
             <span className="text-[10px] font-mono-nums text-[#6F7F75] tracking-wider uppercase">
               Direct Farmer Access

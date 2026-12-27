@@ -31,7 +31,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#16221A]/12 text-xs text-[#14281D] shadow-xs">
               <span className="w-2 h-2 rounded-full bg-[#4F9D2D] animate-pulse" />
               <span className="font-semibold tracking-wider uppercase font-mono-nums text-[10px]">
-                Stillfield Dawn Harvest Slot
+                Direct Market Dawn Harvest Slot
               </span>
               <span className="text-[#6F7F75]">·</span>
               <span className="text-[#3E4F44]">Active cold transit across 14 estates</span>
@@ -42,7 +42,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
             </h1>
 
             <p className="text-[#3E4F44] text-base md:text-lg leading-relaxed max-w-2xl font-claude-sans">
-              Inspired by the Stillfield landcare philosophy. Cut out the 4-tier supermarket intermediary chain. Every harvest batch is logged with soil pH, morning cut timestamps, and 100% transparent direct disbursements in Indian Rupees (₹).
+              Cut out the 4-tier supermarket intermediary chain. Every harvest batch is logged with soil pH, morning cut timestamps, and 100% transparent direct disbursements in Indian Rupees (₹).
             </p>
 
             {/* CTAs with 3D Tactile Buttons */}

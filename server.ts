@@ -41,7 +41,7 @@ app.use(express.json());
 app.get('/api/health', (_req: Request, res: Response) => {
   res.json({
     status: 'ok',
-    service: 'Stillfield Direct Market Access API',
+    service: 'Direct Market Access API',
     uptime: process.uptime(),
     timestamp: new Date().toISOString(),
     environment: process.env.NODE_ENV || 'development',
@@ -83,9 +83,9 @@ const ai = new GoogleGenAI({
   },
 });
 
-// System instruction for the Stillfield Agronomist & Harvest Concierge
-const SYSTEM_INSTRUCTION = `You are the Stillfield Agronomist & Harvest Concierge, representing Stillfield Estate & Direct Farm Access.
-Stillfield connects conscious households directly with local regenerative growers, dry-farmed orchards, and artisan millers with 100% direct price transparency in Indian Rupees (₹).
+// System instruction for the Direct Market Access Agronomist & Harvest Concierge
+const SYSTEM_INSTRUCTION = `You are the Direct Market Access Agronomist & Harvest Concierge.
+Direct Market Access connects conscious households directly with local regenerative growers, dry-farmed orchards, and artisan millers with 100% direct price transparency in Indian Rupees (₹).
 You are thoughtful, articulate, warm, and deeply knowledgeable about soil biology, heirloom seed lines, dawn harvesting, culinary preparation, and grower economic equity.
 Always format currency in Indian Rupees (₹). Keep responses elegant, structured, and helpful.`;
 
@@ -94,13 +94,13 @@ function generateAgronomistFallback(userQuery: string): string {
   const q = userQuery.toLowerCase();
 
   if (q.includes('dawn') || q.includes('harvest') || q.includes('cut') || q.includes('today')) {
-    return `Greetings from the Stillfield estate plots. Today's dawn harvest (between 04:30 AM and 06:15 AM) yielded exceptionally crisp Fractal Romanesco Cauliflower (₹320), heritage dry-farmed San Marzano Tomatoes (₹380/crate), dew-cut Lacinato Kale (₹180/bunch), and wild-strain Golden Chanterelles (₹680). 
+    return `Greetings from our partner farms. Today's dawn harvest (between 04:30 AM and 06:15 AM) yielded exceptionally crisp Fractal Romanesco Cauliflower (₹320), heritage dry-farmed San Marzano Tomatoes (₹380/crate), dew-cut Lacinato Kale (₹180/bunch), and wild-strain Golden Chanterelles (₹680).
 
 Every crate is currently held at 4.5°C in our central hydro-cooling hub to preserve natural turgor and cellular sugars before electric van dispatch.`;
   }
 
   if (q.includes('rupee') || q.includes('payout') || q.includes('price') || q.includes('ledger') || q.includes('₹')) {
-    return `Under Stillfield’s Fair Price Ledger, out of every rupee you spend, exactly 88.5% is disbursed directly into the grower's account within 24 hours of harvest. 
+    return `Under the Direct Market Fair Price Ledger, out of every rupee you spend, exactly 88.5% is disbursed directly into the grower's account within 24 hours of harvest.
 
 For instance, on our ₹380 San Marzano tomato crate, ₹338 goes straight to farmer Alejandro Cruz. The remaining ₹42 covers refrigerated electric transit (7.5%) and minimal platform upkeep (4%). This compares to conventional supermarket supply chains where growers receive less than 22 paise per rupee.`;
   }
@@ -117,7 +117,7 @@ I recommend separating into florets, tossing with cold-pressed mustard oil, sea 
 Rapid hydro-cooling within 30 minutes of field cut immediately arrests cellular respiration, preventing natural enzymes from breaking down precious Vitamin C and delicate sugars. This ensures that what arrives at your kitchen door has the exact aromatic and nutritional profile of a morning garden stroll.`;
   }
 
-  return `Greetings from Stillfield. We cultivate and curate direct-market heirloom crops with verified soil biology across 14 partner estates in Russian River Basin and Putah Creek. 
+  return `Greetings from Direct Market Access. We curate direct-market heirloom crops with verified soil biology across 14 partner estates.
 
 Whether you require guidance on today's dawn harvest batches, our 88.5% direct grower revenue ledger, or culinary pairings for tonight's table, I am here at your service.`;
 }

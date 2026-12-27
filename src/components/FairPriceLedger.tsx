@@ -126,11 +126,11 @@ export const FairPriceLedger: React.FC = () => {
             </p>
           </div>
 
-          {/* Card B: Stillfield Direct Market Access */}
+          {/* Card B: Direct Market Access */}
           <div className="p-6 rounded-2xl bg-[#14281D] text-white space-y-4 shadow-lg">
             <div className="flex items-center justify-between border-b border-white/10 pb-3">
               <div>
-                <span className="text-xs uppercase font-bold text-[#95FB71]">Stillfield Direct Model</span>
+                <span className="text-xs uppercase font-bold text-[#95FB71]">Direct Market Model</span>
                 <h3 className="font-claude-serif font-bold text-xl text-white">Direct-to-Grower Ledger</h3>
               </div>
               <span className="text-xs text-[#0A1710] font-bold bg-[#95FB71] px-2.5 py-1 rounded-full">
@@ -162,7 +162,7 @@ export const FairPriceLedger: React.FC = () => {
 
               <div>
                 <div className="flex justify-between font-medium mb-1">
-                  <span className="text-white/80">Stillfield Platform Upkeep</span>
+                  <span className="text-white/80">Direct Market Platform Upkeep</span>
                   <span className="font-mono-nums text-white/90">₹{Math.round(directPlatform).toLocaleString()}</span>
                 </div>
                 <div className="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
@@ -188,7 +188,7 @@ export const FairPriceLedger: React.FC = () => {
       {/* Concrete Farm Reinvestment Case Studies */}
       <div className="space-y-4">
         <h3 className="font-claude-serif font-bold text-2xl text-[#16221A]">
-          What Direct Payouts Fund on Stillfield Partner Farms
+          What Direct Payouts Fund on Partner Farms
         </h3>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
