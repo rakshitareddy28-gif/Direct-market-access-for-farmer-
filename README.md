@@ -1,4 +1,4 @@
-# Stillfield — Direct Market Access to Regenerative Farmers
+# Direct Market Access to Regenerative Farmers
 
 [![Production Ready](https://img.shields.io/badge/Production-Ready-brightgreen.svg)](#)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](#)

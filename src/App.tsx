@@ -471,7 +471,7 @@ export default function App() {
                     Every Rupee Accounted For On Every Single Crate
                   </h3>
                   <p className="text-xs md:text-sm text-white/80 leading-relaxed font-claude-sans">
-                    When you order through Stillfield, 88.5% of your basket total is disbursed straight into the grower's account within 24 hours. Compare our transparent ledger against the 4-tier supermarket supply chain.
+                    When you order through Direct Market Access, 88.5% of your basket total is disbursed straight into the grower's account within 24 hours. Compare our transparent ledger against the 4-tier supermarket supply chain.
                   </p>
                   <div className="pt-2 flex flex-wrap gap-3">
                     <button
@@ -626,12 +626,12 @@ export default function App() {
         delivery={activeDelivery}
       />
 
-      {/* Stillfield Editorial Footer */}
+      {/* Editorial Footer */}
       <footer className="mt-20 bg-[#14281D] text-white border-t border-[#14281D]/10 py-12 px-4 md:px-8">
         <div className="max-w-[1360px] mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-white/75">
           <div className="flex items-center gap-2">
             <span className="font-claude-serif font-bold text-base text-white">
-              Stillfield
+              Direct Market Access
             </span>
             <span>·</span>
             <span>Direct Market Access & Regenerative Provenance</span>

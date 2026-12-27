@@ -167,7 +167,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
               <div 
                 style={{ width: `${(produce.priceBreakdown.platformFee / produce.price) * 100}%` }} 
                 className="bg-[#8C5332] h-full" 
-                title="Stillfield Platform Upkeep"
+                title="Direct Market Platform Upkeep"
               />
             </div>
 
@@ -182,7 +182,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
               </div>
               <div>
                 <span className="text-[#8C5332] font-bold block font-mono-nums">₹{produce.priceBreakdown.platformFee.toLocaleString()} (5%)</span>
-                <span className="text-[#6F7F75] text-[11px]">Stillfield Platform</span>
+                <span className="text-[#6F7F75] text-[11px]">Direct Market Platform</span>
               </div>
             </div>
           </div>

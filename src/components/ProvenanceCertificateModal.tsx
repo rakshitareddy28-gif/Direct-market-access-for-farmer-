@@ -23,8 +23,8 @@ export const ProvenanceCertificateModal: React.FC<ProvenanceCertificateModalProp
   const handleShare = () => {
     if (navigator.share) {
       navigator.share({
-        title: `Stillfield Harvest Provenance Certificate #${delivery.orderId}`,
-        text: `Verified 88.5% direct farmer payout and 4.5°C cold chain dispatch from Stillfield Estate.`,
+        title: `Direct Market Harvest Provenance Certificate #${delivery.orderId}`,
+        text: `Verified 88.5% direct farmer payout and 4.5°C cold chain dispatch.`,
         url: window.location.href,
       }).catch(() => {});
     } else {
@@ -67,7 +67,7 @@ export const ProvenanceCertificateModal: React.FC<ProvenanceCertificateModalProp
             Official Registry of Provenance
           </div>
           <h2 className="font-claude-serif font-bold text-3xl sm:text-4xl text-[#16221A] tracking-tight">
-            Stillfield Harvest Certificate
+            Direct Market Harvest Certificate
           </h2>
           <p className="text-xs text-[#6F7F75] font-mono-nums">
             Batch Authentication Code: STF-ROC-{delivery.orderId}
